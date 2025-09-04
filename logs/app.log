@@ -1,0 +1,9 @@
+{"level":"info","message":"POST /create_user"}
+{"level":"info","message":"GET /"}
+{"level":"info","message":"GET /"}
+{"level":"info","message":"GET /"}
+{"level":"info","message":"POST /create_user"}
+{"level":"info","message":"POST /get_users"}
+{"level":"info","message":"POST /get_users"}
+{"level":"info","message":"POST /delete_user"}
+{"level":"info","message":"POST /create_user"}
